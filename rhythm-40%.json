@@ -1,0 +1,76 @@
+[
+  {
+    "author": "DJ_Laser",
+    "name": "Ortho Magnetic 42%",
+    "notes": "Orthographic and symmetric layout with split spacebar.\nR-space could be used for extra layer or rebind for rhythm game",
+    "css": ""
+  },
+  [
+    "Esc",
+    "Q\n\n\n1",
+    "W\n\n\n2",
+    "E\n\n\n3",
+    "R\n\n\n4",
+    "T\n\n\n5",
+    "Y\n\n\n6",
+    "U\n\n\n7",
+    "I\n\n\n8",
+    "O\n\n\n9",
+    "P\n\n\n0",
+    "Back"
+  ],
+  [
+    "Tab",
+    "A",
+    "S",
+    "D",
+    {
+      "n": true
+    },
+    "F",
+    "G",
+    "H",
+    {
+      "n": true
+    },
+    "J",
+    "K",
+    "L",
+    ";",
+    "Enter"
+  ],
+  [
+    "Shift\n\n\nCaps",
+    "Z",
+    "X",
+    "C",
+    "V",
+    "B",
+    "N",
+    "M",
+    "<\n\n\nVol -",
+    ">\n\n\nVol +",
+    "?\n\n\nMute",
+    "Shift"
+  ],
+  [
+    "Ctrl",
+    "Meta",
+    "Fn",
+    {
+      "a": 0,
+      "w": 3
+    },
+    "",
+    {
+      "w": 3
+    },
+    "",
+    {
+      "a": 4
+    },
+    "Fn",
+    "Alt",
+    "Hyper"
+  ]
+]
